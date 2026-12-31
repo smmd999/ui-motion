@@ -53,3 +53,25 @@ Use an agent that can inspect video frames, run code and export video. FFmpeg an
 - [Motion references](ui-motion-references/) contains 14 clips for study. Creator names are preserved in the filenames where available, including Bogdan Zhuk, Collect UI, Kadir, Kate, Raksha, Tomas and Yousr. The clips belong to their respective creators.
 
 [See my work](https://sarmad.design)
+
+## Reference video credits
+
+Credits below are transcribed from the Finder comments on the 14 reference videos.
+
+**AI effort slider, card details microinteraction, profile picture dynamic island**: [Bogdan Zhuk (@bodya_zhk)](https://x.com/bodya_zhk).
+
+**Scroll animation**: [@learnframer](https://x.com/learnframer), shared by @CollectUI.
+
+**Country selection, date of birth selection, state selection**: @desdiy, via [Abraham John (@Abmankendrick)](https://x.com/Abmankendrick/status/2134937743541055913).
+
+**Create collection animation**: [Kadir (@kadircalik)](https://x.com/kadircalik/status/2137941016418410919).
+
+**Site weather animation**: [Kate (@iamkatefm)](https://x.com/iamkatefm/status/2124514046690922556).
+
+**Context in message**: [Raksha T (@rakshaa_t)](https://x.com/rakshaa_t).
+
+**Size selector for ET AL**: Finder comment links to [@newapology](https://x.com/newapology); creator not specified in the comment.
+
+**Component breakdown, sidebar reveal**: [Tomás Sebastián (@imtomasebastian)](https://x.com/imtomasebastian).
+
+**Photo-taking UX**: [Yousr (@rsuyoy)](https://x.com/rsuyoy).
