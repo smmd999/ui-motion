@@ -56,7 +56,7 @@ Use an agent that can inspect video frames, run code and export video. FFmpeg an
 
 ## Reference video credits
 
-Credits below are transcribed from the Finder comments on the 14 reference videos.
+
 
 **AI effort slider, card details microinteraction, profile picture dynamic island**: [Bogdan Zhuk (@bodya_zhk)](https://x.com/bodya_zhk).
 
@@ -70,7 +70,7 @@ Credits below are transcribed from the Finder comments on the 14 reference video
 
 **Context in message**: [Raksha T (@rakshaa_t)](https://x.com/rakshaa_t).
 
-**Size selector for ET AL**: Finder comment links to [@newapology](https://x.com/newapology); creator not specified in the comment.
+**Size selector for ET AL**: [New Apology (@newapology)](https://x.com/newapology/status/2138289018244923689).
 
 **Component breakdown, sidebar reveal**: [Tomás Sebastián (@imtomasebastian)](https://x.com/imtomasebastian).
 
